@@ -1,0 +1,12 @@
+__pycache__/
+*.npy
+*.gif
+venv/
+.venv/
+mlenv/
+Library/
+Logs/
+Temp/
+UserSettings/
+results/
+.DS_Store
