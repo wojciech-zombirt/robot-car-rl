@@ -12,4 +12,3 @@ A small neural network is evolved with PyGAD to push the ball into the goal.
 ## unity/
 A training setup for driving to a ball (Unity 6, ML-Agents, PPO). See [unity/README.md](unity/README.md).
 
-Built with help from AI assistants.
